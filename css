@@ -1,0 +1,13 @@
+body { background-color: #FAF8F5; color: #1C1917; font-family: 'Noto Sans Ethiopic', 'Abyssinica SIL', 'Nyala', 'Ebrima', 'Power Geez Unicode', 'Visual Geez Unicode', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Classic Amharic Nokia crisp geometric typography styling */ .font-ethiopic, .font-nokia, h1, h2, h3, p, span, button, input { font-family: 'Noto Sans Ethiopic', 'Abyssinica SIL', 'Nyala', 'Ebrima', 'Power Geez Unicode', 'Visual Geez Unicode', 'Inter', sans-serif; letter-spacing: -0.012em; }
+
+/* Traditional Ethiopian geometric border strip */ .tibeb-border { height: 6px; background: repeating-linear-gradient( 90deg, #1B4332 0px, #1B4332 16px, #B45309 16px, #B45309 28px, #991B1B 28px, #991B1B 40px, #FAF8F5 40px, #FAF8F5 44px ); }
+
+/* Crisp book cover depth & spine effect */ .book-cover-shadow { box-shadow: -6px 8px 20px -4px rgba(28, 25, 23, 0.22), inset 6px 0 12px -4px rgba(255, 255, 255, 0.22), inset -2px 0 6px rgba(0, 0, 0, 0.18); transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease; }
+
+.book-card:hover .book-cover-shadow { transform: translateY(-4px) rotate(-0.8deg); box-shadow: -10px 16px 28px -6px rgba(28, 25, 23, 0.28), inset 6px 0 12px -4px rgba(255, 255, 255, 0.28); }
+
+/* Custom scrollbar for clean reading experience */ ::-webkit-scrollbar { width: 8px; height: 8px; } ::-webkit-scrollbar-track { background: #F3EFEA; } ::-webkit-scrollbar-thumb { background: #D6D0C4; border-radius: 999px; } ::-webkit-scrollbar-thumb:hover { background: #B45309; }
+
+/* Fade transition for page reader & tabs */ @keyframes fadeInUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } } .animate-fade-in { animation: fadeInUp 0.28s ease-out forwards; }
